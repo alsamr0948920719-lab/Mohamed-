@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">AstraPulse</string>
+    <string name="notif_channel_vpn_name">Isolated Game VPN</string>
+    <string name="notif_channel_vpn_desc">Status notification for split-tunnel game routing</string>
+    <string name="notif_channel_hud_name">Telemetry HUD Overlay</string>
+    <string name="notif_channel_hud_desc">Status notification for the lightweight floating telemetry overlay</string>
+    <string name="vpn_notif_title">AstraPulse Split-Tunnel Active</string>
+    <string name="vpn_notif_stop">Disconnect</string>
+    <string name="notif_channel_wg_name">AstraPulse WireGuard VPN</string>
+    <string name="notif_channel_wg_desc">Foreground controller notification for isolated WireGuard tunnel</string>
+    <string name="wg_notif_title">AstraPulse WireGuard</string>
+    <string name="wg_notif_stop">إيقاف</string>
+    <string name="hud_notif_title">AstraPulse HUD Active</string>
+    <string name="hud_notif_stop">Close HUD</string>
+    <string name="hud_tap_hint">Tap to toggle mode · Drag to move</string>
+    <string name="theme_title">AstraPulse</string>
+</resources>
